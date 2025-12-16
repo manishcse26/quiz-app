@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz App with Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Login/Register -->
+        <div id="login-register">
+            <h2>Login / Register</h2>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button onclick="registerUser()">Register</button>
+            <button onclick="loginUser()">Login</button>
+            <p id="login-msg"></p>
+        </div>
+
+        <!-- Quiz Section -->
+        <div id="quiz" style="display:none;">
+            <h2 id="question">Question</h2>
+            <ul>
+                <li><button class="answer-btn" onclick="checkAnswer(this)">Option 1</button></li>
+                <li><button class="answer-btn" onclick="checkAnswer(this)">Option 2</button></li>
+                <li><button class="answer-btn" onclick="checkAnswer(this)">Option 3</button></li>
+                <li><button class="answer-btn" onclick="checkAnswer(this)">Option 4</button></li>
+            </ul>
+        </div>
+
+        <!-- Result -->
+        <div id="result" style="display:none;">
+            <h2>Well done <span id="user-name"></span>!</h2>
+            <p>Your score: <span id="score"></span> / <span id="total"></span></p>
+            <button onclick="restartQuiz()">Restart Quiz</button>
+            <button onclick="logout()">Logout</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
